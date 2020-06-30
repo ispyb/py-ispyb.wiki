@@ -56,6 +56,9 @@
 * GET {token}/proposal/{proposal}/shipping/{shippingId}/datacollecitons/list
 * POST {token}/proposal/{proposal}/shipping/save
 
+### user_portal
+* POST {token}/userportal/ingest
+* POST {token}/userportal/updatebydates
 
 
 
